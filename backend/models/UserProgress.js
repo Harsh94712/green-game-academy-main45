@@ -128,7 +128,6 @@ const userProgressSchema = new mongoose.Schema({
 });
 
 // Index for better performance
-userProgressSchema.index({ user: 1 });
 userProgressSchema.index({ totalPoints: -1 });
 userProgressSchema.index({ level: -1 });
 userProgressSchema.index({ streak: -1 });

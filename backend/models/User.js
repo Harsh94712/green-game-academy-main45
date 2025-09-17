@@ -65,7 +65,6 @@ const userSchema = new mongoose.Schema({
 });
 
 // Index for better performance
-userSchema.index({ email: 1 });
 userSchema.index({ passwordResetToken: 1 });
 
 // Virtual for account lock status

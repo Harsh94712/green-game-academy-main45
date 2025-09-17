@@ -337,7 +337,7 @@ const Quiz = () => {
     setAnswers(newAnswers);
     setShowResult(true);
 
-    setTimeout(() => {
+    setTimeout(async () => {
       if (currentQuestion < questions.length - 1) {
         setCurrentQuestion(currentQuestion + 1);
         setSelectedAnswer(null);
